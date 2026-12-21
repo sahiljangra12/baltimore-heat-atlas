@@ -8,12 +8,12 @@
 <meta name="description" content="Tract-level heat vulnerability for Baltimore City: satellite heat, health and social data, validated against heat-related EMS activations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="/baltimore-heat-atlas/vendor/d3.min.js"></script>
 <style>
 /* Layout: a thermal-camera hero (always dark) with the city glowing by surface heat, then a light survey-sheet body:
    explorer (map + tract report card), evidence charts, priority list, method. Stacks to one column on phones. */
 :root{
-  --bg:#eceef0; --paper:#f7f8f9; --panel:#ffffff; --ink:#121419; --ink2:#454b57; --ink3:#767d8a; --rule:#d8dbe0;
+  --bg:#eceef0; --paper:#f7f8f9; --panel:#ffffff; --ink:#121419; --ink2:#454b57; --ink3:#646a75; --rule:#d8dbe0;
   --heat:#d2481b; --heat-deep:#7a230a; --ember:#ff7a2f; --night:#5b4bc4; --cool:#2a6fc9; --leaf:#2f7d2a; --nodata:#d3d6db;
   --alert:#b3121f; --alert-bg:#fde8e8;
   --hero:#0b0c10; --hero-ink:#f3f1ee; --hero-ink2:#a9a6a2; --hero-rule:#2a2b31;
@@ -212,6 +212,16 @@ footer a{color:var(--hero-ink)}
 /* Phones: finger-sized links and chips, readable table headings */
 @media (max-width:760px){.hero .topbar nav a{display:inline-flex;align-items:center;min-height:44px}.chip{min-height:44px}th{font-size:11.5px}.heronote{font-size:12px}label input[type=checkbox]{width:20px;height:20px}}
 </style>
+
+<meta property="og:title" content="Baltimore Heat Atlas">
+<meta property="og:description" content="Tract-level heat vulnerability for Baltimore City: satellite heat, health and social data, validated against heat-related EMS activations.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sahiljangra12.github.io/baltimore-heat-atlas/">
+<meta property="og:image" content="https://sahiljangra12.github.io/assets/social/projects/baltimore-heat-atlas.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sahiljangra12.github.io/assets/social/projects/baltimore-heat-atlas.jpg">
 </head>
 <body>
 
@@ -617,5 +627,5 @@ new MutationObserver(redraw).observe(document.documentElement, {attributes:true,
 </script>
 
 <script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Baltimore Heat Atlas" data-claude="on"></script>
-</body>
+<script src="/baltimore-heat-atlas/vendor/a11y.js" defer></script></body>
 </html>
